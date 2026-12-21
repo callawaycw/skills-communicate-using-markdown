@@ -1,9 +1,9 @@
-<h1> Daily Planning </h1> 
+# Daily Planning
 Here is some text
 
 <img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="300" align="right">
 
-<h2> Morning Learning </h2>
+## Morning Learning
 Message for the day
 
 + Item 1
@@ -18,7 +18,7 @@ Message for the day
 - [x] Task 2
 - [ ] Task 3
 
-<h2> Review </h2>
+## Review
 Convert an image or video from dark mode to light mode using [ffmpeg](https://www.ffmpeg.org)
 
 ```bash
